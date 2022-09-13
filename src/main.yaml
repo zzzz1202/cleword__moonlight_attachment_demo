@@ -1,0 +1,14 @@
+$schema: Attachement
+
+附件:
+  图标: https://static.cleword.cn/uploads/04318d3f/9tkuSuW2vXJlMbDQT8S8V.svg # image
+       # https://static.cleword.cn/uploads/04318d3f/BwwMQV2yr7UOw5WAeaink.svg folder
+       # https://static.cleword.cn/uploads/04318d3f/joKeOG_4Jh71i9OjUawQJ.svg video
+  分页:
+    - 内容:
+        - 地址: 
+          名称:
+    - contents:
+        - url: 
+          name:
+    

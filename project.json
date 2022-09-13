@@ -1,0 +1,16 @@
+{
+  "name": "视频课_素材库语法模板",
+  "description": "",
+  "version": "0.0.1",
+  "main": "main",
+  "input": "src",
+  "output": "out",
+  "schema": {
+    "url": "https://test.cleword.cn/modelling/moonlight/schema"
+  },
+  "system": {
+    "name": "Moonlight",
+    "url": "https://test.cleword.cn/client/moonlight/#/system"
+  },
+  "cover": "https://static.cleword.cn/uploads/27a1ee22/T0JryqKQXWtiqygAl5yQ2.webp.jpeg"
+}
